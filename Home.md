@@ -1,6 +1,6 @@
 Welcome to the Ettercap wiki!
 
-# Introduction
+# Introduction & Contents
 
 This wiki is designed to provide both novice and advance user with various background information regarding Ettercap. It is just as Ettercap a community project and contributions are highly appreciated. It is deemed as an extension to the information available on Ettercap's man page.
 
